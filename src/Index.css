@@ -1,0 +1,292 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    background-attachment: fixed;
+}
+#nav_items{
+    height: 8vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 20px;
+    border: 1px solid lightgray;
+}
+#nav_button{
+    font-size: 1vw;
+    outline: none;
+    border: none;
+    text-align: center;
+    padding: 10px;
+    background-color: black;
+    color: white;
+    border-radius: 15px;
+    font-size: 12px;
+}
+#nav_p{
+    font-size: 14px; 
+}
+#header1
+{
+  height: 13vh;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  border: 1px solid lightgray;
+}
+#header1_div1_items{
+    display: flex;
+    justify-content: flex-end;
+    column-gap: 80px;
+    align-items: center;
+
+}
+#header1_div2_items
+{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    column-gap: 80px;
+}
+#kfc_image_icon{
+    width: 50px;
+    height: 50px;
+}
+#header2{
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 20px;
+    background-color: black;
+    border: 1px solid gray;
+}
+#start_order_button{
+   font-size: 1vw;
+    outline: none;
+    border: none;
+    text-align: center;
+    padding: 20px 50px;
+    background-color: red;
+    color: white;
+    border-radius: 50px;
+    font-size: 12px;
+
+}
+#header_2_heading{
+    color: white;
+}
+#main_div_1{
+    height: 13vh;
+    background-color: white;
+}
+#main_div_2{
+    height: 10vh;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+#main_div2_button{
+    width: 30vw;
+    border: none;
+    outline: none;
+    border-top: 1px solid gray;
+
+}
+#main_div_3{
+    border: 1px solid lightgray;
+    height: 65vh;
+   display: flex; 
+   justify-content: space-evenly;
+   align-items: center;
+   column-gap: 5vh;
+
+}
+#main_parent_div{
+    height: 175vh;
+    display: flex;
+    flex-direction: column;
+    gap: 5vh;
+
+}
+#main_div3_1{
+    width: 50vw;
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-end;
+    gap: 5vh;
+}
+#main_div3_2{
+    width: 50vw;
+    height:60vh;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5vh;
+}
+#main_div3_2_first{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5vh;
+}
+.div3_image_size{
+    width: 40vh;
+    height: 25vh;
+} 
+#main_div3_2_first_innner_div_items{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#main_div3_2_second{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5vh;
+}
+/* #main_div_5_1
+{
+    width: 20vw; 
+}
+#main_div_5_2{
+    width: 60vw;
+} */
+#main_div_4,#main_div_5
+{
+    height: 32vh;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+#main_div_4_1,#main_div_4_2,#main_div_4_3,#main_div_4_4,#main_div_5_1,#main_div_5_2{
+    display: flex;
+    flex-direction: column;
+    gap: 5vh;
+    align-items: center;
+}
+#cards_parent_div{
+    padding-left: 5vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5vh;
+    height: 100vh;
+
+}
+#mini_div{
+    
+    height: 3vw;
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 3vh;
+}
+.mini_cylinders{
+    width: 1vw;
+    height: 3vw;
+background-color: orangered;
+
+}
+#cards_container{
+    overflow: auto;
+    height: 64vh;
+    display: flex;
+    gap: 5vw;
+    justify-content: space-evenly;
+    align-items: center;
+
+
+}
+/* #card_1,#card_2,#card_3,#card_4,#card_5,#card_6{
+    background-color: lightgoldenrodyellow;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3vh;
+} */
+ #cards_container{
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    overflow: auto;
+
+ }
+ #card_2{
+     width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 2vh;
+    justify-content: center;
+    align-items: center;
+
+
+ }
+ #card_1{
+    margin-left: 6vw;
+    width: 100%;
+    display: flex;
+    gap: 10vh;
+    align-items: center;
+    overflow: auto;
+
+
+ }
+#token_image{
+    width: 20vw;
+    height: 30vh;
+}
+.token_button{
+ padding: 10px 40px;
+  margin: none;
+  outline: none;
+  background-color: black;
+  color: white;
+  border-radius: 40px;
+  font-size: 12px;
+  text-align: center;
+}
+#footer_parent_div{
+    margin-top: 1vw;
+    height: 70vh;
+    background-color: black;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+#footer_div_2,#footer_div_3,#footer_div_4,#footer_div_5,#footer_div_6,#footer_div_7{
+   display: flex; 
+   flex-direction: column;
+   align-items: center;
+   color: white;
+   gap: 1vh;
+}
+ #footer_div_6{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1vh;
+    color: white;
+} 
+/* #footer_div_6_cont
+{
+    display: flex;
+    color: white;
+} */
+#location_image{
+    color: red;
+}
+.images_footer_div7
+{
+    width: 7vw;
+}
+#kfc_footer_image{
+    width: 5vw;
+}
